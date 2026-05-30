@@ -1,0 +1,217 @@
+                                         /*body */
+body{font-family: Arial, Helvetica, sans-serif;
+   background-color: skyblue;
+   border: 3px solid skyblue;
+   }
+    
+body #accueil,footer{
+         margin: 10px;
+    }
+
+
+                                                 /*header */
+header{
+       background-color: whitesmoke;
+       margin-bottom: 5px;
+       margin-top:0px;
+       width: 100%;
+    }
+    header img{
+        width: 25%;
+    }
+header p{
+    width: 25%;
+      color: rgb(214,32,32)
+}
+
+
+                                                    /*accueil*/
+  /*#accueil img{float: left;
+      margin: 15px;
+
+}
+#accueil article,aside{display: inline-block;
+    vertical-align: text-bottom;
+    margin: 12px;
+    width: 60%;
+
+              width: 30px;
+}
+#accueil aside{
+            background-image: url(image/fond_jaune2.png);
+            width: 30%;
+            border-radius: 10px;
+            position: relative;
+            background-image: url(fond_jaune2.png);
+            color: rgb(5,36, 47,0.886);}
+#accueil aside,article{display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    margin-top: auto;
+    width: 30%;}
+#accueil img,article,aside{
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    }
+#accueil{
+       background-color: whitesmoke;
+       border: 3px  solid skyblue;}*/
+       section{
+        display: flex;
+        margin: 20px;
+
+       }
+       article{
+        width: 70%;
+        padding: 15px;
+       }
+       article h2{
+              color: #333;
+       }
+       article p{
+        text-align: justify;
+        line-height: 1.8;
+
+       }
+       aside{
+        width: 30%;
+        background-image: #eeeeee;
+        padding: 15px;
+        margin-left: 20px;
+        border-radius: 5px;
+       }
+       aside{
+        color: #003366;
+       }
+       
+
+
+                                                      /*presentation*/
+
+ #article_presentation,#aside_presentation{
+        display: inline-block;
+        margin: 10px;
+    
+}
+#presentation{
+     background-color: whitesmoke;
+     border: 3px  solid skyblue;
+}
+#article_presentaion{
+        width: 60%;}
+
+#aside_presentation{
+    width: 40%;
+    border-radius: 10px;
+    height: 20%;
+    margin-top: 100px;
+    background-image: url(fond_jaune2.png);
+}
+#aside_presentation{
+    float: right;
+    }
+#aside_presentation img{
+    margin:8px;
+}
+
+                                   /*formation*/
+#formation {
+      background-color:whitesmoke;
+      border: 3px  solid skyblue;
+    width: 100%;}
+      
+
+#formation table thead{ text-align: center;}
+#formation article{
+width: 75%;
+}
+#formation table{
+    border-collapse: collapse;
+    padding: 50px;
+    margin:14px auto;
+    font-size: 15px;
+    width: 30px auto;
+    height: 70px;
+    background-color: rosybrown;
+    border: 1px solid black;
+    
+}
+#formation{
+    background-color: whitesmoke;
+}
+                                 /*admission*/
+#admission article{
+     width: 75%;
+}
+ #admission{
+        background-color: whitesmoke;
+        border: 3px  solid skyblue;
+     }
+nav{
+    background-color: whitesmoke;
+    width: 100%;
+}
+nav li{display: inline-block;
+    margin: 12px;
+}
+nav ul li a{color: rgb(214,32,32);
+    text-decoration: none;
+
+}
+                                                  /*contact*/
+#contact div{
+        display: inline-block;
+        margin: 55px;
+        vertical-align: top;
+}
+ #contact {
+        background-color: whitesmoke;
+        border: 3px  solid skyblue;
+    }
+
+
+                                         /*footer*/
+footer{
+    width: 100%;
+      display: flex;
+      background-color: whitesmoke;
+      border-bottom: black;
+
+}
+footer ul{list-style: none;
+    padding: 0;
+    color: darkslateblue;
+
+}
+footer p1{color: mediumblue;
+
+}
+footer div{flex: 1;
+    padding: 0 10px;
+    }
+footer h2{margin-bottom: 10px;
+        color: black;
+      }
+#section_article{
+    display: flex;
+    padding: 10px;
+}
+#article_accueil img{
+    float: left;
+    margin-right: 10px;
+}
+#article_accueil{
+    width: 70%;
+}
+#aside_accueil{
+    width: 20%;
+    background-image: url(fond_jaune2.png);
+    border-radius: 10px;
+    height: 40%;
+    margin-top: 100px;
+}
+#section_accueil{
+    background-color: whitesmoke;
+    width: 100%;
+}
